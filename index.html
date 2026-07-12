@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Anmol 💙</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);
+      color: #fff;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+    h1 { 
+      font-size: 55px; 
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 15px rgba(0,0,0,0.2);
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+    .subtitle { font-size: 20px; margin-bottom: 25px; opacity: 0.95; }
+    
+    .photo {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      border: 5px solid white;
+      box-shadow: 0 0 30px rgba(102, 166, 255, 0.7);
+      object-fit: cover;
+      margin: 20px auto;
+      transition: 0.3s;
+    }
+    .photo:hover { transform: scale(1.05); }
+
+    .card {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(12px);
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+      max-width: 700px;
+      margin: 25px auto;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .food { font-size: 40px; }
+    .reasons { text-align: left; line-height: 2.2; font-size: 18px; }
+    button {
+      background: #66a6ff;
+      color: white;
+      border: none;
+      padding: 18px 40px;
+      border-radius: 50px;
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 20px;
+      box-shadow: 0 4px 15px rgba(102,166,255,0.4);
+    }
+    button:hover { transform: scale(1.08); background: #4a90e2; }
+    .footer { margin-top: 40px; opacity: 0.9; font-size: 14px; }
+    .heart { color: #ff4d6d; display: inline-block; animation: beat 1.2s infinite; }
+    @keyframes beat { 0%,100%{transform:scale(1);} 50%{transform:scale(1.3);} }
+    .joke { font-style: italic; opacity: 0.8; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Hey Anmol! 💙</h1>
+  <p class="subtitle">A little corner of the internet, made just for YOU</p>
+
+  <img src="anmol.jpg" alt="Anmol" class="photo">
+
+  <div class="card">
+    <h2>Dearest Cute Friend Anmol,</h2>
+    <p style="font-size:18px; line-height:1.9;">
+      I made this all by myself, just to tell you how special you are to me. 
+      Thank you for being you. Thank you for all the care, laughs, and memories. 
+      You deserve the whole world <span class="heart">❤️</span>
+    </p>
+    <p class="food">P.S: Paneer Poori treat pending 😋</p>
+  </div>
+
+  <div class="card">
+    <h2>10 Reasons You're Amazing</h2>
+    <div class="reasons">
+      1. You always think about others first<br>
+      2. You are the most caring person I know<br>
+      3. You are so loyal and so good<br>
+      4. You make even boring days fun<br>
+      5. You have the best advice<br>
+      6. You remember small things about me<br>
+      7. You are my person to call for anything<br>
+      8. Your name means "priceless" and you really are<br>
+      9. You try to make "impossible" possible... even that marriage thing 😂<br>
+      10. Because I’m lucky to have a friend like you <span class="heart">💎</span>
+    </div>
+    <p class="joke">*Note: Point 9 is still "IMPOSSIBLE" from my side hehe*</p>
+  </div>
+
+  <button onclick="alert('FOR MY DEAREST CUTE FRIEND ANMOL 💙\n\nThis was made with so much love, all by me, just for you.\n\nThank you for being in my life.')">Click Me for a Surprise</button>
+
+  <p class="footer">Made with <span class="heart">❤️</span> by your friend | 2026</p>
+
+</body>
+  </html>
